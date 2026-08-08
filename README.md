@@ -1,15 +1,15 @@
 # 🌌 JARVIS Gesture Overlay
 
 <p align="center">
-  <a href="#english-english"><b>English 🇬🇧</b></a> | 
-  <a href="#русский-russian"><b>Русский 🇷🇺</b></a>
+  <a href="#english"><b>English 🇬🇧</b></a> | 
+  <a href="#русский"><b>Русский 🇷🇺</b></a>
 </p>
 
 ---
 
-# English (English)
+# English
 
-**JARVIS Gesture Overlay** is a high-tech, touchless macOS system control interface utilizing hand gestures, standard webcams, Google MediaPipe, and native macOS graphic modules (Cocoa/PyObjC).
+**JARVIS Gesture Overlay** is a high-tech, touchless macOS system-control interface that uses hand gestures, a standard webcam, Google MediaPipe, and native macOS graphics frameworks (Cocoa/PyObjC).
 
 Unlike bulky OpenCV window solutions, JARVIS operates entirely in the background. It displays only a **native HUD interface** and a **holographic virtual keyboard** floating on top of all applications, allowing you to use Chrome, VS Code, or Terminal uninterrupted while managing your computer through air gestures.
 
@@ -28,7 +28,7 @@ Unlike bulky OpenCV window solutions, JARVIS operates entirely in the background
 ## 🛠️ Project Architecture
 
 ```bash
-pythoncam/
+jarvis-app/
 ├── jarvis.py             # Main entrypoint (launches Cocoa GUI & MediaPipe threads)
 ├── vision.py             # Legacy debug script using a standard OpenCV window
 ├── requirements.txt      # Python dependencies
@@ -70,6 +70,7 @@ pip3 install -r requirements.txt
 > Main libraries used:
 > * `mediapipe` — Hand landmarks tracking
 > * `opencv-python` — Camera capture and frame manipulation
+> * `numpy` — Frame array processing
 > * `pyautogui` — Keyboard & mouse event simulation
 > * `pyobjc-framework-Cocoa` — macOS native window handling and styling
 
@@ -145,9 +146,9 @@ When the cursor hovers over a key, the key lights up in a vibrant Magenta glow a
 
 <br>
 
-# Русский (Russian)
+# Русский
 
-**JARVIS Gesture Overlay** — это высокотехнологичная система бесконтактного управления macOS с помощью жестов рук, использующая веб-камеру, Google MediaPipe и нативные графические компоненты macOS (Cocoa/PyObjC). 
+**JARVIS Gesture Overlay** — это высокотехнологичная система бесконтактного управления macOS с помощью жестов рук, использующая веб-камеру, Google MediaPipe и нативные графические компоненты macOS (Cocoa/PyObjC).
 
 В отличие от стандартных решений с громоздкими окнами предпросмотра OpenCV, JARVIS работает в фоновом режиме, отображая лишь **нативный HUD-интерфейс** и **виртуальную клавиатуру** прямо поверх всех окон. Вы можете продолжать работу в браузере, терминале или IDE, управляя системой движениями рук в воздухе.
 
@@ -166,7 +167,7 @@ When the cursor hovers over a key, the key lights up in a vibrant Magenta glow a
 ## 🛠️ Архитектура проекта
 
 ```bash
-pythoncam/
+jarvis-app/
 ├── jarvis.py             # Главная точка входа. Запуск GUI и фонового потока MediaPipe
 ├── vision.py             # Устаревший отладочный скрипт с обычным окном OpenCV
 ├── requirements.txt      # Зависимости проекта
@@ -208,6 +209,7 @@ pip3 install -r requirements.txt
 > Основные используемые библиотеки:
 > * `mediapipe` — трекинг кистей рук и ключевых точек
 > * `opencv-python` — захват кадров с камеры
+> * `numpy` — обработка массивов кадров
 > * `pyautogui` — эмуляция системных событий мыши и клавиатуры
 > * `pyobjc-framework-Cocoa` — создание прозрачных окон и рендеринг HUD средствами macOS
 
